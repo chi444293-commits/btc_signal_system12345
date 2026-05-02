@@ -1,0 +1,53 @@
+Collecting pandas
+  Using cached pandas-3.0.2-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting numpy
+  Using cached numpy-2.4.4-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting pandas-ta
+  Using cached pandas_ta-0.4.71b0-py3-none-any.whl.metadata (2.3 kB)
+Collecting rich
+  Using cached rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting schedule
+  Using cached schedule-1.2.2-py3-none-any.whl.metadata (3.8 kB)
+Collecting python-dotenv
+  Using cached python_dotenv-1.2.2-py3-none-any.whl.metadata (27 kB)
+Collecting loguru
+  Using cached loguru-0.7.3-py3-none-any.whl.metadata (22 kB)
+Requirement already satisfied: python-dateutil>=2.8.2 in .\venv\Lib\site-packages (from pandas) (2.9.0.post0)
+Requirement already satisfied: tzdata in .\venv\Lib\site-packages (from pandas) (2026.2)
+Collecting numba==0.61.2 (from pandas-ta)
+  Using cached numba-0.61.2-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Collecting tqdm>=4.67.1 (from pandas-ta)
+  Using cached tqdm-4.67.3-py3-none-any.whl.metadata (57 kB)
+Collecting llvmlite<0.45,>=0.44.0dev0 (from numba==0.61.2->pandas-ta)
+  Using cached llvmlite-0.44.0-cp313-cp313-win_amd64.whl.metadata (5.0 kB)
+Collecting numpy
+  Using cached numpy-2.2.6-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting markdown-it-py>=2.2.0 (from rich)
+  Using cached markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich)
+  Using cached pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting colorama>=0.3.4 (from loguru)
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting win32-setctime>=1.0.0 (from loguru)
+  Using cached win32_setctime-1.2.0-py3-none-any.whl.metadata (2.4 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich)
+  Using cached mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Requirement already satisfied: six>=1.5 in .\venv\Lib\site-packages (from python-dateutil>=2.8.2->pandas) (1.17.0)
+Using cached pandas-3.0.2-cp313-cp313-win_amd64.whl (9.7 MB)
+Using cached pandas_ta-0.4.71b0-py3-none-any.whl (240 kB)
+Using cached numba-0.61.2-cp313-cp313-win_amd64.whl (2.8 MB)
+Using cached numpy-2.2.6-cp313-cp313-win_amd64.whl (12.6 MB)
+Using cached llvmlite-0.44.0-cp313-cp313-win_amd64.whl (30.3 MB)
+Using cached rich-15.0.0-py3-none-any.whl (310 kB)
+Using cached pygments-2.20.0-py3-none-any.whl (1.2 MB)
+Using cached schedule-1.2.2-py3-none-any.whl (12 kB)
+Using cached python_dotenv-1.2.2-py3-none-any.whl (22 kB)
+Using cached loguru-0.7.3-py3-none-any.whl (61 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Using cached mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Using cached tqdm-4.67.3-py3-none-any.whl (78 kB)
+Using cached win32_setctime-1.2.0-py3-none-any.whl (4.1 kB)
+Installing collected packages: win32-setctime, schedule, python-dotenv, pygments, numpy, mdurl, llvmlite, colorama, tqdm, pandas, numba, markdown-it-py, loguru, rich, pandas-ta
+
+Successfully installed colorama-0.4.6 llvmlite-0.44.0 loguru-0.7.3 markdown-it-py-4.0.0 mdurl-0.1.2 numba-0.61.2 numpy-2.2.6 pandas-3.0.2 pandas-ta-0.4.71b0 pygments-2.20.0 python-dotenv-1.2.2 rich-15.0.0 schedule-1.2.2 tqdm-4.67.3 win32-setctime-1.2.0
